@@ -1,0 +1,8 @@
+langchain-community
+langchain
+langgraph
+faiss-cpu
+pypdf
+langchain_google_genai
+langsmith
+sentence-transformers
