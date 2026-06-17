@@ -1,0 +1,1 @@
+A Retrieval-Augmented Generation (RAG) chatbot built to deliver reliable and context-aware responses by combining semantic search with Large Language Models. The system retrieves relevant documents from a vector database and uses them as context to generate accurate answers, reducing hallucinations and improving response quality.
